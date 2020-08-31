@@ -22,6 +22,6 @@ sed -E 's/[0-9]([A-Z]{3}[0-9]{2})/9\1/' $FILE_INPUT
 # matches digit '1' followed by 3 uppercase and 2 digit characters
 sed -E 's/1([A-Z]{3}[0-9]{2})/9\1/' $FILE_INPUT
 #
-mv $FOLDER_INPUT/$FILE_INPUT $FOLDER_INPUT/$FILE_OUTPUT
+mv $FOLDER_INPUT/$FILE_INPUT $FOLDER_OUTPUT/$FILE_OUTPUT
 echo "DONE"
 ~~~~~~~~
