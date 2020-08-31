@@ -1,4 +1,4 @@
-here below a bash script to backup a Redmine website. 
+Here below a bash script to backup a Redmine website. 
 [Redmine](https://redmine.org/) is a flexible project management web application. Written using the Ruby on Rails framework, it is cross-platform and cross-database. 
 The script makes a local backup into /home/redmine folder (but you can adapt to your needs of course) and then push it to a FTP server.
 
