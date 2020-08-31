@@ -4,9 +4,9 @@ The script makes a local backup into /home/redmine folder (but you can adapt to 
 
 ~~~~~~~~
 #!/bin/bash
-
+#
 NOW=`date +'%Y.%m.%d %T'`
-
+#
 echo $NOW' Start'
 DB_USERNAME='sql_user'
 DB_PASSWORD='PASSWORD'
@@ -24,12 +24,12 @@ passftp=FTP_PASSWORD
 #hostftp=your.ftp.com
 hostftp=FTP_ip
 portftp=21
-#
 REMOTE_FTP_FOLDER=/redmine-back
-#LOCAL_BACKUP_FOLDER=/home/redmine/Documents/backup_redmine/
+#
 GS_FILENAME='redmine_winmedia_full_backup_'`date +%Y%m%d`'.tar.gz'
 NOW=`date +'%Y.%m.%d %T'`
 # BUILDING BACKUP DIRECTORIES
+#LOCAL_BACKUP_FOLDER=/home/redmine/Documents/backup_redmine/
 echo $NOW' Setting up directories'
 mkdir $BACKUP_ROOT -p
 mkdir $BACKUP_ROOT_REDMINE -p
@@ -59,6 +59,6 @@ echo $NOW' ncftp to ftp server'
 ncftpput -u $loginftp -p $passftp -P $portftp -F $hostftp $REMOTE_FTP_FOLDER $BACKUP_ROOT_REDMINE/full/'redmine_winmedia_full_backup_'`date +%Y%m%d`'.tar.gz';
 NOW=`date +'%Y.%m.%d %T'`
 #
-echo $NOW' Backup end'
+echo $NOW' BACKUP AND TRANSFER FINISHED'
 #
 ~~~~~~~~
