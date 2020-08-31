@@ -1,18 +1,19 @@
 # SERVER TO SERVER WORDPRESS MIGRATION
-
 ~~~~~~~~
 #!/bin/bash
 NOW=`date +'%Y.%m.%d'`
 echo $NOW' Start'
+#
 #################################### LOCAL ####################################
-############ local credentials SQL ####################
-
+############ SQL LOCAL CREDENTIALS ############################################
+#
 SITE_NAME="site-name"
 DB_USERNAME="db-username"
 DB_PASSWORD="secret_password"
 DB_NAME="db-name"
-############ local files ###########################################################
-##dossier local WP
+#
+############ LOCAL FILES ###########################################################
+#
 WP_ROOT="/var/www/root-folder"
 ##Dossier root Backup
 LOCAL_ROOT_BACK='/home/path/site_backup'
