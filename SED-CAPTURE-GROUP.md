@@ -1,7 +1,7 @@
 Let's give a string like this one:
 `1XYZ00`
 
-we need to change the first number at position 1, and only this one.
+we need to change the first number at position 1, and only this one, and replace with 9.
 
 The solution is below with SED capture Group
 
